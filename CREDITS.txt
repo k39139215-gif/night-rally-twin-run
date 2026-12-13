@@ -1,0 +1,41 @@
+MODEL CREDITS
+
+2019 Lamborghini Huracán EVO, Galaxy Car Showroom
+https://sketchfab.com/3d-models/2019-lamborghini-huracan-evo-71b4b185956d466689ad6edf759ec8b4
+CC BY 4.0. Original model modified with livery, racing number, winter road lights, materials, wheel animation, suspension clearance and custom Three.js scene.
+License https://creativecommons.org/licenses/by/4.0/
+
+Lamborghini Aventador with Interior, BlackCube
+https://sketchfab.com/3d-models/lamborghini-aventador-with-interior-36eb1fa54a0d4be695d4cd90c30f4ff1
+CC BY 4.0. Original model modified with pearl paint, livery, racing number, winter road lights, steering and wheel animation, materials and custom Three.js scene.
+License https://creativecommons.org/licenses/by/4.0/
+
+ENGINE SOUND CREDITS
+
+2018 Lamborghini Huracan Performante Sound And Top Speed, NewsTechCars, CC BY 3.0
+https://www.youtube.com/watch?v=QsDJ3Y7k4qg
+https://commons.wikimedia.org/wiki/File:Lamborghini_Huracan_Performante_-_engine_and_exhaust_sound_(YouTube_QsDJ3Y7k4qg).opus
+https://creativecommons.org/licenses/by/3.0/
+
+Sound of Lamborghini Aventador SV, Chester Ng, CC BY 3.0
+https://www.youtube.com/watch?v=rhVwG9PpGgQ
+https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_SV_-_engine_and_exhaust_sound_(YouTube_rhVwG9PpGgQ).opus
+https://creativecommons.org/licenses/by/3.0/
+
+WINTER ROAD SOUND CREDITS
+
+Car14.m4a, ihaevevaa. Recorded in winter during a car pass in Vuores, Tampere, Finland. The description notes studded-tire buzz, tire traction and the crunch of snow and ice. CC0 1.0.
+https://freesound.org/people/ihaevevaa/sounds/713619/
+The included audio is the creator's 5.8 second high-quality streaming preview from the item.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+ORIGINAL MUSIC AND EFFECTS
+
+Northbound. Original 24-second instrumental score composed for Twin Run in F-sharp minor at 120 BPM. Composed and synthesized in score.py. The melody cadence resolves in the closing shot.
+
+The stereo engine, soundtrack, surface sound, and master are made by this project. Recorded model-specific source sounds and the winter road sample are mixed with phase-locked harmonic engine notes, timed gear-cut accents, pass-by stereo motion, wheel-ground contact, and shoreline snow and ice transitions. No arbitrary library SFX.
+
+BUNDLED LIBRARIES
+
+Three.js r187. MIT license in LICENSE-THREE.txt.
+Draco glTF decoder. Apache 2.0 license in DRACO-LICENSE.txt.
